@@ -1,2 +1,2 @@
-from .phyphoxBLE import *
+from .phyphoxBLE import PhyphoxBLE
 from .experiment import *
